@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 # 💫 About Me:
 
 - 🔭 I'm currently working on AI internships to elevate my career 
-- 🌱 I'm currently learning Software Engineering @ AAU - AAiT mainly focusing on AI/ML, model training and AGI
+- 🌱 I'm currently studying Software Engineering @ AAU - AAiT mainly focusing on AI/ML, Cybersecurity and AGI
 - 😄 Pronouns: HE/HIM
 
 ---
